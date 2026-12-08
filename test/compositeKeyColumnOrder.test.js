@@ -74,4 +74,22 @@ describe('Primary keys in ALTER scripts', () => {
 		assert.match(script, /PRIMARY KEY \(a\)/);
 		assert.match(script, /INCLUDE \(d, b\)/);
 	});
+
+	it('leaves out a key column that no longer exists in the table', () => {
+		const collection = getCollection({
+			primaryKey: {
+				old: [],
+				new: [
+					{
+						constraintName: 'pk_t',
+						compositePrimaryKey: [{ keyId: 'guid-c' }, { keyId: 'guid-deleted' }, { keyId: 'guid-a' }],
+					},
+				],
+			},
+		});
+
+		const script = getScript(collection);
+
+		assert.match(script, /PRIMARY KEY \(c, a\)/);
+	});
 });
