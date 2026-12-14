@@ -9,6 +9,11 @@ const {
 
 const amountOfColumnsInRegularPk = 1;
 
+const getExistingKeys = _ => (keys, entity) => {
+	const { clean } = require('../../../utils/general')(_);
+	return require('../../../ddlProvider/ddlHelpers/keyHelper')(_, clean).getExistingKeys(keys, entity.role);
+};
+
 class PkTransitionDto {
 	/**
 	 * @type {boolean}
@@ -236,14 +241,7 @@ const getConstraintNameForCompositePk = (primaryKey, entityName) => {
  * */
 const getCreateCompositePKDDLProviderConfig = _ => (primaryKey, entityName, entity) => {
 	const constraintName = getConstraintNameForCompositePk(primaryKey, entityName);
-	const pkColumns = _.toPairs(entity.role.properties)
-		.filter(([name, jsonSchema]) =>
-			Boolean(primaryKey.compositePrimaryKey.find(keyDto => keyDto.keyId === jsonSchema.GUID)),
-		)
-		.map(([name, jsonSchema]) => ({
-			name,
-			isActivated: jsonSchema.isActivated,
-		}));
+	const pkColumns = getExistingKeys(_)(primaryKey.compositePrimaryKey, entity);
 
 	let storageParameters = '';
 	let includeColumns = [];
@@ -251,14 +249,7 @@ const getCreateCompositePKDDLProviderConfig = _ => (primaryKey, entityName, enti
 		storageParameters = primaryKey.indexStorageParameters;
 	}
 	if (primaryKey.indexInclude) {
-		includeColumns = _.toPairs(entity.role.properties)
-			.filter(([name, jsonSchema]) =>
-				Boolean(primaryKey.indexInclude.find(keyDto => keyDto.keyId === jsonSchema.GUID)),
-			)
-			.map(([name, jsonSchema]) => ({
-				name,
-				isActivated: jsonSchema.isActivated,
-			}));
+		includeColumns = getExistingKeys(_)(primaryKey.indexInclude, entity);
 	}
 
 	return {
@@ -422,14 +413,7 @@ const getCreateRegularPKDDLProviderConfig = _ => (columnName, columnJsonSchema, 
 			storageParameters = constraintOption.indexStorageParameters;
 		}
 		if (constraintOption.indexInclude) {
-			includeColumns = _.toPairs(entity.role.properties)
-				.filter(([name, jsonSchema]) =>
-					Boolean(constraintOption.indexInclude.find(keyDto => keyDto.keyId === jsonSchema.GUID)),
-				)
-				.map(([name, jsonSchema]) => ({
-					name,
-					isActivated: jsonSchema.isActivated,
-				}));
+			includeColumns = getExistingKeys(_)(constraintOption.indexInclude, entity);
 		}
 	}
 
