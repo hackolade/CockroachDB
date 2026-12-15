@@ -443,11 +443,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -455,6 +457,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -466,6 +469,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -578,11 +582,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -590,6 +596,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -601,6 +608,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -967,11 +975,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -979,6 +989,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -990,6 +1001,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1102,11 +1114,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -1114,6 +1128,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -1125,6 +1140,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1463,11 +1479,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -1475,6 +1493,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -1486,6 +1505,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1598,11 +1618,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -1610,6 +1632,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -1621,6 +1644,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1998,11 +2022,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -2010,6 +2036,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -2021,6 +2048,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2133,11 +2161,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -2145,6 +2175,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -2156,6 +2187,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2586,11 +2618,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -2598,6 +2632,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With options",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -2609,6 +2644,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2721,11 +2757,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -2733,6 +2771,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With options",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -2744,6 +2783,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3068,11 +3108,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -3080,6 +3122,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With options",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -3091,6 +3134,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3203,11 +3247,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -3215,6 +3261,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With options",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -3226,6 +3273,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3571,11 +3619,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -3583,6 +3633,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With options",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -3594,6 +3645,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3706,11 +3758,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Include non-key columns",
 						"propertyKeyword": "indexInclude",
+						"enableForReference": true,
 						"propertyType": "fieldList",
 						"template": "orderedList",
 						"propertyTooltip": "The optional INCLUDE clause specifies a list of columns which will be included in the constraint as non-key columns."
@@ -3718,6 +3772,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "With storage parameters",
 						"propertyKeyword": "indexStorageParameters",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "codeEditor",
 						"templateOptions": {
@@ -3729,6 +3784,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
