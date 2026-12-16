@@ -79,7 +79,7 @@ const queryConstants = {
 	GET_SAMPLED_DATA: (fullTableName, jsonColumns) => `SELECT ${jsonColumns} FROM ${fullTableName} LIMIT $1;`,
 
 	GET_SAMPLED_DATA_SIZE: (fullTableName, jsonColumns) => `
-        SELECT sum(pg_column_size(_hackolade_tmp_sampling_tbl.*)) AS _hackolade_tmp_sampling_tbl_size 
+        SELECT sum(pg_column_size(_hackolade_tmp_sampling_tbl.*)) AS sampling_size 
         FROM (SELECT ${jsonColumns} FROM ${fullTableName} LIMIT $1) AS _hackolade_tmp_sampling_tbl;`,
 
 	GET_TABLE_CONSTRAINTS: `
@@ -310,8 +310,7 @@ const queryConstants = {
 };
 
 const getQueryName = query => {
-	const queryEntry =
-		Object.entries(queryConstants).find(([queryName, constantQuery]) => query === constantQuery) || [];
+	const queryEntry = Object.entries(queryConstants).find(([, constantQuery]) => query === constantQuery) || [];
 
 	return queryEntry[0] || 'Custom query';
 };
