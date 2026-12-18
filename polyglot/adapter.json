@@ -232,5 +232,19 @@
 				}
 			}
 		]
+	},
+	"postConvert": {
+		"modify": {
+			"field": [
+				[
+					"removeProperties",
+					{
+						"key": "mode",
+						"value": ["int", "int2", "int4"]
+					},
+					["precision"]
+				]
+			]
+		}
 	}
 }
